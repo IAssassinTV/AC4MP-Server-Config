@@ -32,10 +32,9 @@
     <CommunityInfo LowToMediumThresholdComActivity="250" MediumToHighThresholdComActivity="1000" CoefToGetSessions="0.2"/>
     <TriParams>
       <pingRange ping="100" score="2.5"/>
-      <pingRange ping="200" score="1.8"/>
-      <pingRange ping="250" score="1.6"/>
-      <pingRange ping="300" score="1.4"/>
-      <pingRange ping="400" score="1"/>
+      <pingRange ping="150" score="1.2"/>
+      <pingRange ping="200" score="0.8"/>
+      <pingRange ping="301" score="0.08"/>
       <pingRange ping="-1" score="0"/>
       <sessionLevelRange levelDifference="2" score="2.0"/>
       <sessionLevelRange levelDifference="5" score="1.6"/>
